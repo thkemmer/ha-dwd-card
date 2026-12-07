@@ -4,11 +4,5 @@ coverage
 .DS_Store
 *.log
 
-# Allow Gemini specific files
-!GEMINI.md
-! .gemini/
-! .gemini/skills/
-
-# Ignore everything else in .gemini except skills
-.gemini/*
-!.gemini/skills/
+# Ignore local agent state directories
+.gemini/
