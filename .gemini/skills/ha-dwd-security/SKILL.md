@@ -20,4 +20,4 @@ This protocol ensures the project remains secure and up to date.
 Every maintenance change MUST follow the **ha-dwd-development** workflow:
 1. **Stage 0**: Run tests, build, and lint.
 2. **CI Check**: Verify via `gh run list` after pushing to a temporary branch.
-3. **Merge**: Only merge to `main` after local and remote validation is successful.
+3. **Merge**: After validation, merge via GitHub PR into `main`, sync local `main`, and delete the temporary branch.
